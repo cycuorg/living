@@ -5,6 +5,22 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <p>all: <a href="https://cycu.org/all">https://cycu.org/all</a> (包羅萬象)</p>
 <p>health: <a href="https://cycu.org/health">https://cycu.org/health</a> (健康)</p>
 <p>history: <a href="https://cycu.org/history">https://cycu.org/history</a> (歷史)</p>
@@ -24,6 +40,22 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <p>維修紀錄: SW112G 使用 4 年，可能因為水質問題，導致兩個零件損壞。</p>
 <p>線上報修網站: <a href="https://www.twtoto.com.tw/service-contact.aspx">https://www.twtoto.com.tw/service-contact.aspx</a> </p>
 <p><img src="/images/TOTO_SW112G.jpg" width="150" height="267" caption="false"></p>
@@ -34,6 +66,22 @@
 <p>零件名稱: 進水器 </p>
 <p style="padding-left: 30px;">零件編號: B3800E</p>
 <h1>math_eq</h1>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 <p>針對頁面中有數學方程式者，可以在標題之後的 html 碼中放入下列 script:</p>
@@ -57,6 +105,21 @@ src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"&gt;
 &lt;/script&gt;</pre>
 <p></p>
 <h1>生活經濟學</h1>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- MathJax Configuration -->
 <p>
 <script>
@@ -492,9 +555,9 @@ window.MathJax = {
 </table>
 <p>雖然 B 家庭的收入是 A 家庭的兩倍，但真正重要的是 B 家庭能夠保留更多收入，投入未來資產累積。</p>
 <p>這也解釋了為什麼 Kim 和 John 的故事具有代表性：收入提高，如果沒有改變消費習慣，財務自由仍然可能遙不可及。</p>
-<h4><strong>六、我對這部紀錄片的深度評價：它有哪些優點與不足？</strong></h4>
+<h4><strong>六、這部紀錄片的深度評價：它有哪些優點與不足？</strong></h4>
 <p>這部影片值得觀看，但不能把它當成完整的經濟學或投資學教材。</p>
-<p>我認為可以從五個方面評價。</p>
+<p>可以從五個方面評價。</p>
 <h4><strong>1. 最大的優點：把理財從抽象數字變成生活問題</strong></h4>
 <p>一般財務書籍經常介紹：</p>
 <ul>
@@ -513,7 +576,7 @@ window.MathJax = {
 <p><strong>財富累積必須同時處理收入、支出與投資三個方向。</strong></p>
 <p>如果一個人每個月都在負債，即使投資知識再豐富，也很難真正改善財務狀況。</p>
 <h4><strong>3. 個人理財無法完全解決結構性的經濟問題</strong></h4>
-<p>這是我認為影片最值得批判的地方。</p>
+<p>這是這部影片最值得批判的地方。</p>
 <p>例如 Lindsey 的問題，不完全是她不懂得理財。</p>
 <p>她面對的是：</p>
 <ul>
@@ -547,7 +610,7 @@ window.MathJax = {
 </ul>
 <p>因此，應該把影片看成財務教育的入門，而不是成功案例的長期追蹤研究。</p>
 <h4><strong>七、把影片的理財思想應用到台灣</strong></h4>
-<p>如果把這部影片的觀念轉換成台灣家庭可以執行的財務制度，我會建議建立以下架構。</p>
+<p>如果把這部影片的觀念轉換成台灣家庭可以執行的財務制度，建議建立以下架構。</p>
 <p><strong>台灣家庭五層財務管理架構</strong></p>
 <h4><strong>第五層：財務自主</strong></h4>
 <p>被動收入與長期退休資產</p>
@@ -569,7 +632,7 @@ window.MathJax = {
 <li>退休後的生活支出，應以實際家庭需求而不是單純套用美國公式估算。</li>
 </ol>
 <h4><strong>八、整部影片最重要的結論</strong></h4>
-<p>我認為《聰明生活經濟學》真正想告訴觀眾的，不是如何賺到第一桶金，而是如何改變自己與金錢之間的關係。</p>
+<p>《聰明生活經濟學》真正想告訴觀眾的，不是如何賺到第一桶金，而是如何改變自己與金錢之間的關係。</p>
 <p>四組人物代表四種不同的財務困境：</p>
 <table>
 <thead>
@@ -610,7 +673,7 @@ window.MathJax = {
 <li><strong>Kim、John：如何讓累積的資產換取人生自由？</strong></li>
 </ul>
 <p>這四個問題合起來，才是一個完整的個人財務管理觀念。</p>
-<p>我特別認同影片隱含的一個人生哲學：</p>
+<p>特別認同影片隱含的一個人生哲學：</p>
 <p><strong>金錢的真正價值，不是讓一個人能夠購買多少東西，而是讓一個人能夠擁有多少選擇的自由。</strong></p>
 <p>如果一個人年收入很高，卻必須不斷工作才能維持昂貴的生活方式，那麼他未必真正富有。</p>
 <p>反過來說，一個收入普通的人，如果能夠控制支出、沒有沉重債務、擁有足夠儲蓄與長期投資資產，也可能擁有更大的生活自主權。</p>
@@ -722,7 +785,7 @@ window.MathJax = {
 <p>這兩句話對現代家庭理財有很深刻的實用價值。</p>
 <p>一般人往往將理財想像成每天計算帳目、研究股票、追蹤市場、決定何時買進與賣出。</p>
 <p>然而，如果一個家庭必須每天依靠高度意志力才能維持正常財務管理，這套制度通常很難長期持續。</p>
-<p>真正有效的財務管理，應該盡可能將正確行為制度化。</p>
+<p>真正<strong>有效的財務管理，應該盡可能將正確行為制度化</strong>。</p>
 <p>例如：</p>
 <ul>
 <li><strong>薪水入帳後自動轉帳至儲蓄帳戶</strong>。</li>
@@ -744,22 +807,17 @@ window.MathJax = {
 <p>現代財務管理中的風險預防、保險規劃、緊急預備金與資產配置，其實都可以與這種思想相互印證。</p>
 <p><strong>最好的財務管理，不是每天忙著解決問題，而是事先建立一套讓問題不容易發生的制度。</strong></p>
 <h4><strong>五、易經乾卦：自強不息，財富累積需要長期紀律</strong></h4>
-<p><a href="https://images.openai.com/static-rsc-4/WTu5-3snQ3PVQTD1oc8MbPAMKNiWzKfYI0oGN0mjsA7il3h5ImZ-Djkp8ueAAhJU1RV-GCxCFnpgxfAmg7oxlFXFTVvTQ5qeatTB52R0N-3nLWZ-Y6RKk2kXUqcmS1aWCsPMc0_C0KWngFLb4oPsbmGlSwgMxSpSWRHXX8XSZEY?purpose=inline">I Ching Hexagram 1 — Qián (The Creative): Meaning, Lines, Interpretation</a></p>
-<p><a href="https://ichingai.info/en/hexagrams/01-qian/?utm_source=chatgpt.com">ichingai.info</a></p>
 <p>《易經》第一卦乾卦：</p>
 <blockquote>
 <p>天行健，君子以自強不息。</p>
 </blockquote>
 <p>乾卦六爻皆陽，象徵剛健、創造、進取與持續發展。</p>
 <p>如果將乾卦放在家庭財務規劃中，它所代表的不是鼓勵人們不斷追逐金錢，而是強調一種持續改善自身條件的能力。</p>
-<p>財富累積是一個長期過程。</p>
+<p><strong>財富累積是一個長期過程</strong>。</p>
 <p>無論是增加專業能力、提高工作收入、建立儲蓄習慣，還是學習投資知識，都需要長期投入。</p>
-<p>這與現代投資中的複利概念有某種值得比較的相似性。</p>
+<p>這與<strong>現代投資中的複利概念</strong>有某種值得比較的相似性。</p>
 <p>假設每月固定投資 10,000 元，年化報酬率假設為 5%，每月底投入，持續 30 年：</p>
-<p>長期定期投資的複利示意</p>
-<p>每月投入 1 萬元，假設年化報酬率 5%，按月複利；非實際報酬預測。</p>
-<p>0 萬元250 萬元500 萬元750 萬元1K 萬元051015202530</p>
-<p>以上為四捨五入的示意數值，未計入稅費、通膨與交易成本。30 年本金合計 360 萬元。</p>
+<p>未計入稅費、通膨與交易成本。30 年本金合計 360 萬元。</p>
 <p>這個例子說明，長期累積所產生的成果，並不只是來自最初投入多少錢，也與時間及持續性有關。</p>
 <p>乾卦的思想可以轉化成三個財務原則：</p>
 <p><strong>第一，自勝者強。</strong></p>
@@ -768,7 +826,7 @@ window.MathJax = {
 <p>勝人者有力，自勝者強。</p>
 </blockquote>
 <p>家庭財務最重要的競爭對手，其實不是別人，而是自己的慾望、衝動與不理性。</p>
-<p>能夠控制消費、避免追逐市場熱門題材、持續執行長期投資計畫，才是真正的自我管理能力。</p>
+<p>能夠<strong>控制消費、避免追逐市場熱門題材、持續執行長期投資計畫，才是真正的自我管理能力</strong>。</p>
 <p><strong>第二，持續改善能力。</strong></p>
 <p>不要只依靠削減支出累積財富，也要持續提高自身創造收入的能力。</p>
 <p>Lindsey 的故事便說明，發展藝術專長、建立第二收入來源，有時比單純節省小額支出更能改變長期財務條件。</p>
@@ -778,18 +836,16 @@ window.MathJax = {
 <p>不過，乾卦的剛健也必須受到其他卦象的調節，否則容易變成過度自信。</p>
 <p>這正是《易經》最有智慧的地方。</p>
 <h4><strong>六、易經坤卦：厚德載物，財富累積必須建立在家庭穩定之上</strong></h4>
-<p><a href="https://images.openai.com/static-rsc-4/fXxeLrqLw7wYIlKj-0r04YmK_MKzrtCPlF4oZO9ExOmn1Bi4q4cIXadJfYp7uNcuoTIvHoHwyPwbeenLivWrOvue2LrxqwJYNhx2HZeTbCsVz2KlgEn5z91ACxUrgIJ04hfxQOt0I38HPUdTb6EjYqreT9eagki4mCjSW-pRstQ?purpose=inline">倪海厦《易经》六十四卦，第二卦“坤为地”,图示讲解_什么_先生_时候</a></p>
-<p><a href="https://www.sohu.com/a/666181812_121663109?utm_source=chatgpt.com">sohu.com</a></p>
 <p>《易經》第二卦坤卦：</p>
 <blockquote>
 <p>地勢坤，君子以厚德載物。</p>
 </blockquote>
 <p>如果乾卦代表進取與創造，那麼坤卦就代表承載、穩定、包容與持續支持。</p>
-<p>家庭財務不能只有乾卦的積極進取，也必須有坤卦的穩健承載。</p>
+<p>家庭財務<strong>不能只有乾卦的積極進取，也必須有坤卦的穩健承載</strong>。</p>
 <p>例如，一個家庭的主要收入者如果只追求事業成長，卻忽略家庭成員的健康、教育、照護與生活需求，那麼即使短期收入增加，也可能使整個家庭失去平衡。</p>
 <p>Ariana 的故事便可以從坤卦的角度重新理解。</p>
 <p>她面對的不是單純的債務問題，而是必須在家庭責任、子女照護、生活開支與債務還款之間取得平衡。</p>
-<p>這時候，財務規劃的目的不是追求最高投資報酬，而是先建立可以承載家庭生活的穩定基礎。</p>
+<p>這時候，<strong>財務規劃的目的不是追求最高投資報酬，而是先建立可以承載家庭生活的穩定基礎</strong>。</p>
 <p>坤卦所提供的啟示是：</p>
 <ol>
 <li>家庭基本生活不能因為投資而受到威脅。</li>
@@ -800,10 +856,6 @@ window.MathJax = {
 <p>乾坤兩卦合起來，便形成家庭財務的基本原則：</p>
 <p><strong>乾以創造財富，坤以承載財富；乾使家庭持續進步，坤使家庭不因進步而失去穩定。</strong></p>
 <h4><strong>七、易經謙卦與剝卦：財富越增加，越應該保持謙遜並注意衰退徵兆</strong></h4>
-<p><a href="https://images.openai.com/static-rsc-4/coKtMyMlBY61bmxXHqlePRftHPb6ZDnuqqLrLhhCLaY3ekU_y4ft8CpWERgIS_76Drj6X8Eiu80gbMAKAAGU1xWeo0mwoWtAMJyOzzxx_oc5DSesfcZjYVojfPXtPgc6D9HDzlskTUrpywZJ1vDh4n0dQMUQUZTdxrlvzpwZLKA?purpose=inline">《周易》六十四卦的精髓是什么？一篇文章了解清楚，欢迎收藏品鉴_社会</a></p>
-<p><a href="https://images.openai.com/static-rsc-4/QDaY7IWWrsLdoneu4xNTMAWWGpVDgSpOL-Gs0ds-AExn9YmQVP6leC0bJLfI9UGVaUjnicRrWvEZz5w1zjL48cKRO1jbZ8TebfpRIQpTE9V4sAuuiezK2OKx8jcf5WqwgpSfnHyoAelyL6EE-Olyq63q2iSolTmodY0EyU65hbc?purpose=inline">《易经》揭秘23之剥卦：大智慧告诉你，被剥夺的幸福要怎么拿回来_百科TA说</a></p>
-<p><a href="https://images.openai.com/static-rsc-4/KW6xvpU-fuUb5o25CLkxX_3n-5RVilk2eel_eW2LIBBBKJYlwwRoFZLDTunaZI3UrSkY9eUfZVNJDLmBQ3ZxvBEULpX0LzEoiP_GwNsKaxKK1O-lDlHk6V3IcHobXi73OO5koV2Xnv_I4pMqN1-8R0vgRZbgOxZ-UHHxFbluV_4?purpose=inline">Hexagram 15 – Qiān (Modesty) in I Ching: Humility, Balance &amp; Quiet Strength – YOWAYOW</a></p>
-<p>6</p>
 <p>《易經》第十五卦謙卦：</p>
 <blockquote>
 <p>謙謙君子，卑以自牧。</p>
@@ -834,9 +886,6 @@ window.MathJax = {
 <p>如果一個家庭能夠每季檢查收入、支出、負債、現金儲備及投資集中程度，就有機會在財務問題擴大之前採取行動。</p>
 <p>因此，謙卦教人不要因為成功而自滿，剝卦則提醒人不要因為表面繁榮而忽略內部結構的惡化。</p>
 <h4><strong>八、易經既濟與未濟：財務規劃永遠不是一次完成的事情</strong></h4>
-<p><a href="https://images.openai.com/static-rsc-4/I7IjIwfw5TqwphOaXjesfxCl-70fHbOUWptUZnOERLIgHNmA18-i4Phcrq9hONLpP_RnlDFJx-pI0BqwjX1s84hmXaPyzXxR7ihZF_v31a3NFjGxc_RjAu2f4uqtNRgov8qV94w964dh8r5gTdJjSc9eU7Rpth7x-l16gkcYSYA?purpose=inline">Гексаграмма 63: Цзи-цзи (既濟) — Уже конец | Книга Перемен</a></p>
-<p><a href="https://images.openai.com/static-rsc-4/Tiw4b8iaIeWg1jFTfPr4BHlSBoNv_VJqtzky62MaL5xI3FC4bFryh7grFCF-IRTlUOWG6rKI3C2CjxZc-j9YnX5sca5_Sfb98K9GBSlw9CfQAyO54LlBM-z4UloKvi9NS72u-oJDZFSEAlL5EBAvI_o60Qi_vBi7eWYhTMY15II?purpose=inline">I Ching Wall Art for Sale | Redbubble</a></p>
-<p><a href="https://images.openai.com/static-rsc-4/4LGQ349pF_tANhNyMp5GXnO5EeDJ-0ya8VlcyQPjISPeWMhguJ77_3xS6NFl2EOnP4jvAQVxbyBIIUx5zwvzCnalqKcJK1XiC5Bd_NDo9Al1HH4WilJEnluYuTsVToywJxhepkIvnwF_o-UvtnE85PvYjsUsoQsrIsUWEux9DEs?purpose=inline">既济卦卦象，水火既济卦的象征意义-生活文库-汉程生活</a></p>
 <p>《易經》第六十三卦既濟：</p>
 <blockquote>
 <p>既濟，亨小，利貞。初吉終亂。</p>
@@ -860,8 +909,8 @@ window.MathJax = {
 <li>已經建立投資組合，仍然需要隨人生階段調整。</li>
 <li>已經退休，仍然需要管理通膨、醫療及長壽風險。</li>
 </ul>
-<p>既濟提醒我們：成功之後更需要保持警覺。</p>
-<p>未濟則提醒我們：尚未完成並不代表失敗，重要的是持續調整與改善。</p>
+<p>既濟提醒：成功之後更需要保持警覺。</p>
+<p>未濟則提醒：尚未完成並不代表失敗，重要的是持續調整與改善。</p>
 <p>這兩卦其實提供了家庭財務管理中非常重要的循環思想：</p>
 <p><strong>財務規劃不是追求一次性的完美結果，而是持續面對變化、調整制度，使家庭在不同人生階段都能維持合理的財務平衡。</strong></p>
 <h4><strong>九、將老子與易經整合成一套現代家庭財務哲學</strong></h4>
@@ -967,7 +1016,7 @@ window.MathJax = {
 </ol>
 <p>這是將經典思想轉化為現代家庭管理程序的整合模型。</p>
 <h4><strong>十、從個人理財進一步思考：財富究竟應該服務於什麼樣的人生？</strong></h4>
-<p>這是我認為整部紀錄片與中國傳統哲學最值得結合的地方。</p>
+<p>這是整部紀錄片與中國傳統哲學最值得結合的地方。</p>
 <p>現代金融教育經常把財富累積視為一個可以量化的目標：</p>
 <p>多少收入、多少儲蓄、多少投資報酬率、多少退休資產。</p>
 <p>這些數字都很重要，但它們並不能完全回答一個人為什麼需要財富。</p>
@@ -978,7 +1027,7 @@ window.MathJax = {
 <p>其中「知足者富」尤其值得深思。</p>
 <p>它不是說沒有錢也可以說自己富有，而是指出財富的衡量不能完全依賴外在數字。</p>
 <p>一個家庭如果已經有足夠的生活保障、合理的退休準備、可以應付突發狀況的儲備，以及能夠支持自己興趣與人生目標的資源，那麼即使沒有成為社會上最富有的人，也可能已經達到相當程度的富足。</p>
-<p>這也使我們重新理解《聰明生活經濟學》中四組人物的故事。</p>
+<p>這也可重新理解《聰明生活經濟學》中四組人物的故事。</p>
 <p>Lindsey 想要的是有時間追求藝術的自由。</p>
 <p>Teez 需要的是重新取得財務自主的能力。</p>
 <p>Ariana 需要的是讓自己與孩子脫離債務壓力，建立安全感。</p>
@@ -990,15 +1039,15 @@ window.MathJax = {
 <p>這正是老子思想中「無為」與「知足」最值得現代人理解的地方。</p>
 <p>無為不是不努力，而是不做違背事物規律、徒增消耗的事情。</p>
 <p>知足不是停止進步，而是不讓無止境的慾望破壞已經擁有的生活。</p>
-<p>《易經》則進一步提醒我們，人生環境永遠在變化，今天的成功不保證明天的安全，今天的困境也不代表未來沒有機會。</p>
+<p>《易經》則進一步提醒，人生環境永遠在變化，今天的成功不保證明天的安全，今天的困境也不代表未來沒有機會。</p>
 <p>所以，一個成熟的家庭財務制度，必須同時具備進取與節制、成長與保護、規劃與調整。</p>
 <h4><strong>結論：以道御財，以易應變，讓財富成為人生的助力而不是枷鎖</strong></h4>
-<p>如果將《聰明生活經濟學》所提出的現代個人理財觀念，與《道德經》及《易經》的思想合併來看，我們可以得到一個比單純儲蓄或投資更深刻的結論。</p>
+<p>如果將《聰明生活經濟學》所提出的現代個人理財觀念，與《道德經》及《易經》的思想合併來看，可以得到一個比單純儲蓄或投資更深刻的結論。</p>
 <p>家庭財務規劃的真正目的，不是讓每個家庭都成為富豪，而是讓每個家庭都能在自己的條件下，逐步建立安全、穩定與自主的生活。</p>
-<p>老子教導我們，應該認識自然規律、節制慾望、保持彈性，不因追逐外在財物而失去內在平衡。</p>
-<p>《易經》則提醒我們，人生有進有退，財富有盈有虛，任何狀態都不會永遠維持不變。因此，必須在順境時保持謙遜，在逆境時保存實力，在變化發生之前做好準備。</p>
-<p>乾卦的自強不息，使我們不停止學習與創造；坤卦的厚德載物，使我們不忘記家庭責任與生活根本；謙卦使我們不因財富增加而自滿；剝卦使我們懂得注意財務結構的侵蝕；既濟與未濟則提醒我們，財務管理是一個永遠需要持續修正的過程。</p>
-<p>如果要將這些思想濃縮成一套現代家庭財務哲學，我會用以下八句話作為結語：</p>
+<p>老子特別提醒，應該認識自然規律、節制慾望、保持彈性，不因追逐外在財物而失去內在平衡。</p>
+<p>《易經》則提醒，人生有進有退，財富有盈有虛，任何狀態都不會永遠維持不變。因此，必須在順境時保持謙遜，在逆境時保存實力，在變化發生之前做好準備。</p>
+<p>乾卦的自強不息，建議不停止學習與創造；坤卦的厚德載物，建議不忘記家庭責任與生活根本；謙卦建議不因財富增加而自滿；剝卦建議必須懂得注意財務結構的侵蝕；既濟與未濟則提出建言，財務管理是一個永遠需要持續修正的過程。</p>
+<p>如果要將這些思想濃縮成一套現代家庭財務哲學，可以用以下八句話作為結語：</p>
 <h4><strong>家庭財務八則</strong></h4>
 <h4><strong>道法自然，量力而為。</strong></h4>
 <h4><strong>知足不辱，知止不殆。</strong></h4>
@@ -1008,13 +1057,49 @@ window.MathJax = {
 <h4><strong>地勢坤，厚德載物。</strong></h4>
 <h4><strong>謙以自牧，居安思危。</strong></h4>
 <h4><strong>既濟不驕，未濟不餒。</strong></h4>
-<p>最後，我想用《道德經》第三十三章的一句話作為整篇文章的總結：</p>
+<p>最後，可以用《道德經》第三十三章的一句話作為整篇文章的總結：</p>
 <blockquote>
 <p><strong>知足者富。</strong></p>
 </blockquote>
 <p>一個人可以花一生的時間追求財富，卻不一定能因此得到幸福；但如果能夠在追求財富的過程中，理解自己的真正需要，懂得控制慾望，持續培養能力，預防風險，並且讓財富與人生目標保持一致，那麼財富就不再只是銀行帳戶裡的數字，而會成為支持自己與家人安穩生活、自由選擇及持續成長的力量。</p>
 <p><strong>這才是《道德經》、《易經》與現代家庭財務管理三者結合後，最值得我們實踐的智慧：不是追求無止境的富有，而是建立一種即使身處變化之中，仍能安定、從容、有選擇的人生。</strong></p>
+<h1>維修</h1>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h2>微波爐</h2>
+<p>2010 年製作的 Panasonic NN ST557 微波爐 (<a href="/downloads/panasonic_nn_st557_microwave.pdf">panasonic_nn_st557_microwave.pdf</a>)，於 2011 年 1 月 20 日在全國電子購買，期間曾經請原廠更換過薄膜面板。終於在購入將近 16 年之後，Door Opening Lever (爐門撐桿或稱為爐門頂桿，零件 E8) 連桿支撐處斷裂。</p>
+<p><img src="/images/nn_st557_panel.png" alt="" width="300" height="640"></p>
+<p>搜遍全網，只剩<a href="https://www.homeappliancesonline.co.nz/products/panasonic-microwave-door-opening-lever-nnst557mqpq-nnst557wqpq-ha565q00ap">紐西蘭網站上</a>的新品以及蝦皮上的二手品有存貨。</p>
+<p>這只頂桿與爐門卡榫各負責按壓一個微動開關，以便判定爐門是開或關，只有在確定爐門是關閉的情況下，微波爐才會啟動。</p>
+<p><img src="/images/panasonic_nn_st557_door_opening_lever.png" alt="" width="300" height="182"> (斷裂部分在圖左側的軸接凸起臂，主因是按壓處距離撐桿受力支點較遠處，長時間點按撞擊，導致左臂與旋轉軸接凸起小圓柱之間斷裂)</p>
+<p><img src="/images/panasonic_nn_st557_door_opening_lever2.png" alt="" width="300" height="219"></p>
+<p>在考慮購買零件更換前，先用快乾膠接合後，目前只要開門點按時，儘量靠近受力支點 (左側)，希望可以再撐一陣子。</p>
+<p>另外一個辦法，可以自行設法<a href="https://www.printables.com/model/540227-panasonic-microwave-door-release-lever-5y00ap/files">列印</a>一個:</p>
+<p>以下是不同模型的 door opening lever 3D STL 檔案。</p>
+<p><a href="/downloads/Panasonic-Microwave-Door-Release-Lever-PN5Y00AP.stl">Panasonic-Microwave-Door-Release-Lever-PN5Y00AP.stl</a></p>
+<p><img src="/images/microware_nn_st557_lever.png" alt="" width="300" height="119"></p>
+<p><br></p>
 <h1>模式</h1>
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1444,6 +1529,22 @@ window.MathJax = {
 <h4>六、平安是人生的終極幸福</h4>
 <p>不求大富大貴，只求健康、自在、有尊嚴地生活。</p>
 <h1>啟示</h1>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
