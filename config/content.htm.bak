@@ -21,6 +21,13 @@
 
 
 
+
+
+
+
+
+
+
 <p>all: <a href="https://cycu.org/all">https://cycu.org/all</a> (包羅萬象)</p>
 <p>health: <a href="https://cycu.org/health">https://cycu.org/health</a> (健康)</p>
 <p>history: <a href="https://cycu.org/history">https://cycu.org/history</a> (歷史)</p>
@@ -33,6 +40,13 @@
 <p>art: <a href="https://cycu.org/art">https://cycu.org/art</a> (藝術)</p>
 <p>易經: <a href="https://cycu.org/change">https://cycu.org/change</a> (易經)</p>
 <h2>TOTO</h2>
+
+
+
+
+
+
+
 
 
 
@@ -84,6 +98,13 @@
 
 
 
+
+
+
+
+
+
+
 <p>針對頁面中有數學方程式者，可以在標題之後的 html 碼中放入下列 script:</p>
 <pre class="brush:html;auto-links:false;toolbar:false" contenteditable="false">&lt;!-- MathJax Configuration --&gt;
 &lt;script&gt;
@@ -105,6 +126,13 @@ src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"&gt;
 &lt;/script&gt;</pre>
 <p></p>
 <h1>生活經濟學</h1>
+
+
+
+
+
+
+
 
 
 
@@ -1077,11 +1105,22 @@ window.MathJax = {
 
 
 
+
+
+
+
+
+
+
 <h2>微波爐</h2>
-<p>2010 年製作的 Panasonic NN ST557 微波爐 (<a href="/downloads/panasonic_nn_st557_microwave.pdf">panasonic_nn_st557_microwave.pdf</a>)，於 2011 年 1 月 20 日在全國電子購買，期間曾經請原廠更換過薄膜面板。終於在購入將近 16 年之後，Door Opening Lever (爐門撐桿或稱為爐門頂桿，零件 E8) 連桿支撐處斷裂。</p>
+<p>2010 年製作的 Panasonic NN ST557 微波爐 (<a href="/downloads/panasonic_nn_st557_microwave.pdf">panasonic_nn_st557_microwave.pdf</a>)，於 2011 年 1 月 20 日在全國電子購買，期間曾經請原廠更換過薄膜面板。終於在購入將近 16 年之後，Door Opening Lever (爐門撐桿或稱為爐門頂桿，組裝圖中 E8，零件編號: F82565Q00AP) 連桿支撐處斷裂。</p>
+<p>在加拿大賣的 Panasonic 微波爐型號 NNG-D568S，使用相同的 F82565Q00AP 爐門頂桿。</p>
+<p>零件圖檔: <a href="/downloads/F82565Q00AP.zip">F82565Q00AP.zip</a></p>
+<p><img src="/images/F82565Q00AP_3d.png" alt="" width="300" height="330"></p>
 <p><img src="/images/nn_st557_panel.png" alt="" width="300" height="640"></p>
 <p>搜遍全網，只剩<a href="https://www.homeappliancesonline.co.nz/products/panasonic-microwave-door-opening-lever-nnst557mqpq-nnst557wqpq-ha565q00ap">紐西蘭網站上</a>的新品以及蝦皮上的二手品有存貨。</p>
 <p>這只頂桿與爐門卡榫各負責按壓一個微動開關，以便判定爐門是開或關，只有在確定爐門是關閉的情況下，微波爐才會啟動。</p>
+<p><img src="/images/panasonic_nn_st557_door_open_lever.png" alt="" width="300" height="167"></p>
 <p><img src="/images/panasonic_nn_st557_door_opening_lever.png" alt="" width="300" height="182"> (斷裂部分在圖左側的軸接凸起臂，主因是按壓處距離撐桿受力支點較遠處，長時間點按撞擊，導致左臂與旋轉軸接凸起小圓柱之間斷裂)</p>
 <p><img src="/images/panasonic_nn_st557_door_opening_lever2.png" alt="" width="300" height="219"></p>
 <p>在考慮購買零件更換前，先用快乾膠接合後，目前只要開門點按時，儘量靠近受力支點 (左側)，希望可以再撐一陣子。</p>
@@ -1091,6 +1130,13 @@ window.MathJax = {
 <p><img src="/images/microware_nn_st557_lever.png" alt="" width="300" height="119"></p>
 <p><br></p>
 <h1>模式</h1>
+
+
+
+
+
+
+
 
 
 
@@ -1529,6 +1575,13 @@ window.MathJax = {
 <h4>六、平安是人生的終極幸福</h4>
 <p>不求大富大貴，只求健康、自在、有尊嚴地生活。</p>
 <h1>啟示</h1>
+
+
+
+
+
+
+
 
 
 
