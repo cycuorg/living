@@ -178,51 +178,11 @@ pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line 
 </header>
 
 <div id="tipue_search_content">
-<h1>啟示</h1>
+<h1 id="h000008">啟示 <button type="button" class="copy-short-url" style="font-size:.55em;vertical-align:middle;margin-left:8px;padding:4px 8px;cursor:pointer" onclick="copyShortUrl('h000008', this)">複製短網址</button></h1>
 <nav class="page-navigation" aria-label="Page navigation">
 <div class="previous">&lt;&lt; <a href="模式.html">Previous: 模式</a></div>
 <div class="next"></div>
 </nav>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 <p>當許多原本形象良好、事業有成、備受尊敬的業界領袖，突然因為一樁誹聞而陷入輿論風暴，甚至多年建立的聲譽、事業與人際關係都受到嚴重衝擊時，這件事帶給一般人的啟示，其實遠遠超過「名人也會犯錯」這麼簡單。</p>
@@ -621,5 +581,18 @@ pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line 
 <script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
 <script src="./../static/chimper/js/aos.js"></script>
 <script src="./../static/chimper/js/main.js"></script>
+<script>
+async function copyShortUrl(id, button) {
+  const url = new URL('s/' + encodeURIComponent(id) + '/', document.baseURI).href;
+  try {
+    await navigator.clipboard.writeText(url);
+    const old = button.textContent;
+    button.textContent = '已複製';
+    setTimeout(() => button.textContent = old || '複製短網址', 1800);
+  } catch (e) {
+    window.prompt('請複製短網址：', url);
+  }
+}
+</script>
 </body>
 </html>

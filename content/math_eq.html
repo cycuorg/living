@@ -178,36 +178,11 @@ pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line 
 </header>
 
 <div id="tipue_search_content">
-<h1>math_eq</h1>
+<h1 id="h000003">math_eq <button type="button" class="copy-short-url" style="font-size:.55em;vertical-align:middle;margin-left:8px;padding:4px 8px;cursor:pointer" onclick="copyShortUrl('h000003', this)">複製短網址</button></h1>
 <nav class="page-navigation" aria-label="Page navigation">
 <div class="previous">&lt;&lt; <a href="TOTO.html">Previous: TOTO</a></div>
 <div class="next"><a href="生活經濟學.html">Next: 生活經濟學</a> &gt;&gt;</div>
 </nav>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 <p>針對頁面中有數學方程式者，可以在標題之後的 html 碼中放入下列 script:</p>
@@ -229,7 +204,7 @@ window.MathJax = {
 &lt;script defer
 src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"&gt;
 &lt;/script&gt;</pre>
-<p></p>
+<p><br></p>
 <nav class="page-navigation" aria-label="Page navigation">
 <div class="previous">&lt;&lt; <a href="TOTO.html">Previous: TOTO</a></div>
 <div class="next"><a href="生活經濟學.html">Next: 生活經濟學</a> &gt;&gt;</div>
@@ -283,5 +258,18 @@ src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"&gt;
 <script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
 <script src="./../static/chimper/js/aos.js"></script>
 <script src="./../static/chimper/js/main.js"></script>
+<script>
+async function copyShortUrl(id, button) {
+  const url = new URL('s/' + encodeURIComponent(id) + '/', document.baseURI).href;
+  try {
+    await navigator.clipboard.writeText(url);
+    const old = button.textContent;
+    button.textContent = '已複製';
+    setTimeout(() => button.textContent = old || '複製短網址', 1800);
+  } catch (e) {
+    window.prompt('請複製短網址：', url);
+  }
+}
+</script>
 </body>
 </html>

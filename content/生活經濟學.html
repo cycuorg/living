@@ -178,38 +178,16 @@ pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line 
 </header>
 
 <div id="tipue_search_content">
-<h1>生活經濟學</h1>
+<h1 id="h000004">生活經濟學 <button type="button" class="copy-short-url" style="font-size:.55em;vertical-align:middle;margin-left:8px;padding:4px 8px;cursor:pointer" onclick="copyShortUrl('h000004', this)">複製短網址</button></h1>
 <nav class="page-navigation" aria-label="Page navigation">
 <div class="previous">&lt;&lt; <a href="math_eq.html">Previous: math_eq</a></div>
 <div class="next"><a href="維修.html">Next: 維修</a> &gt;&gt;</div>
 </nav>
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- MathJax Configuration -->
 <p>
-<script>
+<script>// <![CDATA[
 window.MathJax = {
     tex: {
         inlineMath: [['$', '$'], ['\\(', '\\)']],
@@ -220,13 +198,13 @@ window.MathJax = {
         typeset: true
     }
 };
-</script>
+// ]]></script>
 </p>
 <!-- MathJax Loader -->
 <p>
-<script src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js">
+<script src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js">// <![CDATA[
 
-</script>
+// ]]></script>
 </p>
 <h4><strong>Netflix 紀錄片《聰明生活經濟學》（Get Smart with Money）完整內容摘要與深度分析</strong></h4>
 <p><strong>《聰明生活經濟學》（Get Smart with Money）</strong> 是 Netflix 於 2022 年推出的個人理財紀錄片，核心主題是：如何透過正確的財務觀念、消費習慣、儲蓄方法與投資策略，逐步擺脫金錢壓力，建立長期財務安全。</p>
@@ -1203,5 +1181,18 @@ window.MathJax = {
 <script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
 <script src="./../static/chimper/js/aos.js"></script>
 <script src="./../static/chimper/js/main.js"></script>
+<script>
+async function copyShortUrl(id, button) {
+  const url = new URL('s/' + encodeURIComponent(id) + '/', document.baseURI).href;
+  try {
+    await navigator.clipboard.writeText(url);
+    const old = button.textContent;
+    button.textContent = '已複製';
+    setTimeout(() => button.textContent = old || '複製短網址', 1800);
+  } catch (e) {
+    window.prompt('請複製短網址：', url);
+  }
+}
+</script>
 </body>
 </html>

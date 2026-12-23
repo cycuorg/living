@@ -1,33 +1,4 @@
 <h1>About</h1>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <p>all: <a href="https://cycu.org/all">https://cycu.org/all</a> (包羅萬象)</p>
 <p>health: <a href="https://cycu.org/health">https://cycu.org/health</a> (健康)</p>
 <p>history: <a href="https://cycu.org/history">https://cycu.org/history</a> (歷史)</p>
@@ -40,36 +11,6 @@
 <p>art: <a href="https://cycu.org/art">https://cycu.org/art</a> (藝術)</p>
 <p>易經: <a href="https://cycu.org/change">https://cycu.org/change</a> (易經)</p>
 <h2>TOTO</h2>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <p>維修紀錄: SW112G 使用 4 年，可能因為水質問題，導致兩個零件損壞。</p>
 <p>線上報修網站: <a href="https://www.twtoto.com.tw/service-contact.aspx">https://www.twtoto.com.tw/service-contact.aspx</a> </p>
 <p><img src="/images/TOTO_SW112G.jpg" width="150" height="267" caption="false"></p>
@@ -80,31 +21,6 @@
 <p>零件名稱: 進水器 </p>
 <p style="padding-left: 30px;">零件編號: B3800E</p>
 <h1>math_eq</h1>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <p>針對頁面中有數學方程式者，可以在標題之後的 html 碼中放入下列 script:</p>
 <pre class="brush:html;auto-links:false;toolbar:false" contenteditable="false">&lt;!-- MathJax Configuration --&gt;
 &lt;script&gt;
@@ -124,33 +40,11 @@ window.MathJax = {
 &lt;script defer
 src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"&gt;
 &lt;/script&gt;</pre>
-<p></p>
+<p><br></p>
 <h1>生活經濟學</h1>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- MathJax Configuration -->
 <p>
-<script>
+<script>// <![CDATA[
 window.MathJax = {
     tex: {
         inlineMath: [['$', '$'], ['\\(', '\\)']],
@@ -161,13 +55,13 @@ window.MathJax = {
         typeset: true
     }
 };
-</script>
+// ]]></script>
 </p>
 <!-- MathJax Loader -->
 <p>
-<script src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js">
+<script src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js">// <![CDATA[
 
-</script>
+// ]]></script>
 </p>
 <h4><strong>Netflix 紀錄片《聰明生活經濟學》（Get Smart with Money）完整內容摘要與深度分析</strong></h4>
 <p><strong>《聰明生活經濟學》（Get Smart with Money）</strong> 是 Netflix 於 2022 年推出的個人理財紀錄片，核心主題是：如何透過正確的財務觀念、消費習慣、儲蓄方法與投資策略，逐步擺脫金錢壓力，建立長期財務安全。</p>
@@ -1092,28 +986,9 @@ window.MathJax = {
 <p>一個人可以花一生的時間追求財富，卻不一定能因此得到幸福；但如果能夠在追求財富的過程中，理解自己的真正需要，懂得控制慾望，持續培養能力，預防風險，並且讓財富與人生目標保持一致，那麼財富就不再只是銀行帳戶裡的數字，而會成為支持自己與家人安穩生活、自由選擇及持續成長的力量。</p>
 <p><strong>這才是《道德經》、《易經》與現代家庭財務管理三者結合後，最值得我們實踐的智慧：不是追求無止境的富有，而是建立一種即使身處變化之中，仍能安定、從容、有選擇的人生。</strong></p>
 <h1>維修</h1>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <h2>微波爐</h2>
 <p>2010 年製作的 Panasonic NN ST557 微波爐 (<a href="/downloads/panasonic_nn_st557_microwave.pdf">panasonic_nn_st557_microwave.pdf</a>)，於 2011 年 1 月 20 日在全國電子購買，期間曾經請原廠更換過薄膜面板。終於在購入將近 16 年之後，Door Opening Lever (爐門撐桿或稱為爐門頂桿，組裝圖中 E8，零件編號: F82565Q00AP) 連桿支撐處斷裂。</p>
+<p>頂桿接近爐門卡榫的位置，原因: 頂桿元件在打開爐門過程，透過外部按鈕滑塊的作動角度頗大 (此設計在新款變頻微電腦微波爐 NN-ST65QB 已經變更設計，滑塊行程短且平順)，若使用者按下外部滑塊的位置偏右側，則相對於頂桿元件的受力支點，其力臂最長，且頂桿元件在支點旋轉時，必須透過撞擊以及機構元件的擠壓，讓爐門的卡榫往上旋轉至開啟狀態。長期開關門的撞擊過程，導致頂桿元件斷裂。</p>
 <p>在加拿大賣的 Panasonic 微波爐型號 NNG-D568S，使用相同的 F82565Q00AP 爐門頂桿。</p>
 <p>零件圖檔: <a href="/downloads/F82565Q00AP.zip">F82565Q00AP.zip</a></p>
 <p><img src="/images/F82565Q00AP_3d.png" alt="" width="300" height="330"></p>
@@ -1128,29 +1003,7 @@ window.MathJax = {
 <p>以下是不同模型的 door opening lever 3D STL 檔案。</p>
 <p><a href="/downloads/Panasonic-Microwave-Door-Release-Lever-PN5Y00AP.stl">Panasonic-Microwave-Door-Release-Lever-PN5Y00AP.stl</a></p>
 <p><img src="/images/microware_nn_st557_lever.png" alt="" width="300" height="119"></p>
-<p><br></p>
 <h1>模式</h1>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <p>當時間可以自主安排的人士而言，人生其實進入了一個非常珍貴的階段。</p>
 <p>這個階段最重要的，不再是賺更多錢、追求更高職位，或不斷證明自己的能力，而是：</p>
 <p><strong>以健康為根本，以規律為骨架，以學習為養分，以家庭為依歸，以心靈平靜為終極目標</strong>。</p>
@@ -1575,46 +1428,6 @@ window.MathJax = {
 <h4>六、平安是人生的終極幸福</h4>
 <p>不求大富大貴，只求健康、自在、有尊嚴地生活。</p>
 <h1>啟示</h1>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <p>當許多原本形象良好、事業有成、備受尊敬的業界領袖，突然因為一樁誹聞而陷入輿論風暴，甚至多年建立的聲譽、事業與人際關係都受到嚴重衝擊時，這件事帶給一般人的啟示，其實遠遠超過「名人也會犯錯」這麼簡單。</p>
 <p>它反映了一個值得深思的人生道理：</p>
 <p><strong>一個人可以花幾十年建立聲望，卻可能因為一時的失慮、一段不當關係或一次錯誤的選擇，在短時間內失去別人長期累積的信任</strong>。</p>

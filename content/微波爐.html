@@ -178,13 +178,15 @@ pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line 
 </header>
 
 <div id="tipue_search_content">
-<h1>微波爐</h1>
+<h1 id="h000006">微波爐 <button type="button" class="copy-short-url" style="font-size:.55em;vertical-align:middle;margin-left:8px;padding:4px 8px;cursor:pointer" onclick="copyShortUrl('h000006', this)">複製短網址</button></h1>
 <nav class="page-navigation" aria-label="Page navigation">
 <div class="previous">&lt;&lt; <a href="維修.html">Previous: 維修</a></div>
 <div class="next"><a href="模式.html">Next: 模式</a> &gt;&gt;</div>
 </nav>
 
+<p><a href="./../downloads/NN-ST557使用說明書.pdf">NN-ST557使用說明書.pdf</a></p>
 <p>2010 年製作的 Panasonic NN ST557 微波爐 (<a href="./../downloads/panasonic_nn_st557_microwave.pdf">panasonic_nn_st557_microwave.pdf</a>)，於 2011 年 1 月 20 日在全國電子購買，期間曾經請原廠更換過薄膜面板。終於在購入將近 16 年之後，Door Opening Lever (爐門撐桿或稱為爐門頂桿，組裝圖中 E8，零件編號: F82565Q00AP) 連桿支撐處斷裂。</p>
+<p>頂桿接近爐門卡榫的位置，原因: 頂桿元件在打開爐門過程，透過外部按鈕滑塊的作動角度頗大 (此設計在新款變頻微電腦微波爐 NN-ST65QB 已經變更設計，滑塊行程短且平順)，若使用者按下外部滑塊的位置偏右側，則相對於頂桿元件的受力支點，其力臂最長，且頂桿元件在支點旋轉時，必須透過撞擊以及機構元件的擠壓，讓爐門的卡榫往上旋轉至開啟狀態。長期開關門的撞擊過程，導致頂桿元件斷裂。</p>
 <p>在加拿大賣的 Panasonic 微波爐型號 NNG-D568S，使用相同的 F82565Q00AP 爐門頂桿。</p>
 <p>零件圖檔: <a href="./../downloads/F82565Q00AP.zip">F82565Q00AP.zip</a></p>
 <p><img src="./../images/F82565Q00AP_3d.png" alt="" width="300" height="330"></p>
@@ -199,7 +201,6 @@ pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line 
 <p>以下是不同模型的 door opening lever 3D STL 檔案。</p>
 <p><a href="./../downloads/Panasonic-Microwave-Door-Release-Lever-PN5Y00AP.stl">Panasonic-Microwave-Door-Release-Lever-PN5Y00AP.stl</a></p>
 <p><img src="./../images/microware_nn_st557_lever.png" alt="" width="300" height="119"></p>
-<p><br></p>
 <nav class="page-navigation" aria-label="Page navigation">
 <div class="previous">&lt;&lt; <a href="維修.html">Previous: 維修</a></div>
 <div class="next"><a href="模式.html">Next: 模式</a> &gt;&gt;</div>
@@ -253,5 +254,18 @@ pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line 
 <script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
 <script src="./../static/chimper/js/aos.js"></script>
 <script src="./../static/chimper/js/main.js"></script>
+<script>
+async function copyShortUrl(id, button) {
+  const url = new URL('s/' + encodeURIComponent(id) + '/', document.baseURI).href;
+  try {
+    await navigator.clipboard.writeText(url);
+    const old = button.textContent;
+    button.textContent = '已複製';
+    setTimeout(() => button.textContent = old || '複製短網址', 1800);
+  } catch (e) {
+    window.prompt('請複製短網址：', url);
+  }
+}
+</script>
 </body>
 </html>

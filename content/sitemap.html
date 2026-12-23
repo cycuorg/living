@@ -180,20 +180,20 @@ pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line 
 <div id="tipue_search_content">
 <h1>網站地圖</h1>
 <ul>
-<li><a href="About.html">About</a>
+<li><a href="About.html">About</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000001', this)">複製短網址</button>
 <ul>
-<li><a href="TOTO.html">TOTO</a></li>
+<li><a href="TOTO.html">TOTO</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000002', this)">複製短網址</button></li>
 </ul>
 </li>
-<li><a href="math_eq.html">math_eq</a></li>
-<li><a href="生活經濟學.html">生活經濟學</a></li>
-<li><a href="維修.html">維修</a>
+<li><a href="math_eq.html">math_eq</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000003', this)">複製短網址</button></li>
+<li><a href="生活經濟學.html">生活經濟學</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000004', this)">複製短網址</button></li>
+<li><a href="維修.html">維修</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000005', this)">複製短網址</button>
 <ul>
-<li><a href="微波爐.html">微波爐</a></li>
+<li><a href="微波爐.html">微波爐</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000006', this)">複製短網址</button></li>
 </ul>
 </li>
-<li><a href="模式.html">模式</a></li>
-<li><a href="啟示.html">啟示</a></li>
+<li><a href="模式.html">模式</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000007', this)">複製短網址</button></li>
+<li><a href="啟示.html">啟示</a> <button type="button" style="font-size:.8em;margin-left:6px" onclick="copyShortUrl('h000008', this)">複製短網址</button></li>
 </ul>
 
 </div><!-- /tipue_search_content -->
@@ -222,5 +222,18 @@ pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line 
 <script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
 <script src="./../static/chimper/js/aos.js"></script>
 <script src="./../static/chimper/js/main.js"></script>
+<script>
+async function copyShortUrl(id, button) {
+  const url = new URL('s/' + encodeURIComponent(id) + '/', document.baseURI).href;
+  try {
+    await navigator.clipboard.writeText(url);
+    const old = button.textContent;
+    button.textContent = '已複製';
+    setTimeout(() => button.textContent = old || '複製短網址', 1800);
+  } catch (e) {
+    window.prompt('請複製短網址：', url);
+  }
+}
+</script>
 </body>
 </html>
