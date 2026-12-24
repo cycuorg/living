@@ -30,13 +30,18 @@
     "title": "微波爐"
   },
   "h000007": {
-    "file": "模式.html",
+    "file": "F82565Q00AP.html",
     "status": "active",
-    "title": "模式"
+    "title": "F82565Q00AP"
   },
   "h000008": {
     "file": "啟示.html",
     "status": "active",
     "title": "啟示"
+  },
+  "h000009": {
+    "file": "模式.html",
+    "status": "active",
+    "title": "模式"
   }
 }
