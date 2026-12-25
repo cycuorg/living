@@ -1023,13 +1023,10 @@ window.MathJax = {
 
 <h2 id="h000006">微波爐</h2>
 <p><a href="/downloads/NN-ST557使用說明書.pdf">NN-ST557使用說明書.pdf</a></p>
+<p><a href="/downloads/PANASONIC-NN-K5840SF-NN-K5841JF-NN-K5740MF-NN-K5741JF-NN-K5640MF-NN-K5540MF-NN-K5541JF-NN-K5542MF-NN-K5543MF-NN-K5544MF-MICROWAVE-OVEN-REPAIR-MANUAL.PDF">PANASONIC-NN-K5840SF-NN-K5841JF-NN-K5740MF-NN-K5741JF-NN-K5640MF-NN-K5540MF-NN-K5541JF-NN-K5542MF-NN-K5543MF-NN-K5544MF-MICROWAVE-OVEN-REPAIR-MANUAL.PDF</a></p>
 <p>2010 年製作的 Panasonic NN ST557 微波爐 (<a href="/downloads/panasonic_nn_st557_microwave.pdf">panasonic_nn_st557_microwave.pdf</a>)，於 2011 年 1 月 20 日在全國電子購買，期間曾經請原廠更換過薄膜面板。終於在購入將近 16 年之後，Door Opening Lever (爐門撐桿或稱為爐門頂桿，組裝圖中 E8，零件編號: F82565Q00AP) 連桿支撐處斷裂。</p>
 <p>頂桿接近爐門卡榫的位置，原因: 頂桿元件在打開爐門過程，透過外部按鈕滑塊的作動角度頗大 (此設計在新款變頻微電腦微波爐 NN-ST65QB 已經變更設計，滑塊行程短且平順)，若使用者按下外部滑塊的位置偏右側，則相對於頂桿元件的受力支點，其力臂最長，且頂桿元件在支點旋轉時，必須透過撞擊以及機構元件的擠壓，讓爐門的卡榫往上旋轉至開啟狀態。長期開關門的撞擊過程，導致頂桿元件斷裂。</p>
 <p>在加拿大賣的 Panasonic 微波爐型號 NNG-D568S，使用相同的 F82565Q00AP 爐門頂桿。</p>
-<p><a href="/downloads/F82565Q00AP爐門頂桿_stl.zip">F82565Q00AP爐門頂桿_stl.zip</a> (<a href="https://www.thingiverse.com/thing:5274499">Source</a>)</p>
-<p><a href="https://cults3d.com/en/3d-model/home/panasonic-microwave-oven-door-opening-button">購買 STL 檔案</a></p>
-<p><a href="/downloads/F82565Q00AP.scad">F82565Q00AP.scad</a></p>
-<p><a href="/downloads/F82565Q00AP.step">F82565Q00AP.step</a></p>
 <p>零件圖檔: <a href="/downloads/F82565Q00AP.zip">F82565Q00AP.zip</a></p>
 <p><img src="/images/F82565Q00AP_3d.png" alt="" width="300" height="330"></p>
 <p><img src="/images/nn_st557_panel.png" alt="" width="300" height="640"></p>
@@ -1039,122 +1036,11 @@ window.MathJax = {
 <p><img src="/images/panasonic_nn_st557_door_opening_lever.png" alt="" width="300" height="182"> (斷裂部分在圖左側的軸接凸起臂，主因是按壓處距離撐桿受力支點較遠處，長時間點按撞擊，導致左臂與旋轉軸接凸起小圓柱之間斷裂)</p>
 <p><img src="/images/panasonic_nn_st557_door_opening_lever2.png" alt="" width="300" height="219"></p>
 <p>在考慮購買零件更換前，先用快乾膠接合後，目前只要開門點按時，儘量靠近受力支點 (左側)，希望可以再撐一陣子。</p>
-<p>另外一個辦法，可以自行設法<a href="https://www.printables.com/model/540227-panasonic-microwave-door-release-lever-5y00ap/files">列印</a>一個:</p>
-<p>以下是不同模型的 door opening lever 3D STL 檔案。</p>
-<p><a href="/downloads/Panasonic-Microwave-Door-Release-Lever-PN5Y00AP.stl">Panasonic-Microwave-Door-Release-Lever-PN5Y00AP.stl</a></p>
-<p><img src="/images/microware_nn_st557_lever.png" alt="" width="300" height="119"></p>
-<p>其他參考資料: <a href="https://www.printables.com/model/1337473-panasonic-microwave-door-lever-f82569y00ap">Panasonic Microwave Door Lever (F82569Y00AP)</a></p>
+<p>另外一個辦法，可以自行設法列印一個。</p>
+<p><a href="/downloads/F82565Q00AP_in_solidcraft_0.71.0.sc">F82565Q00AP_in_solidcraft_0.71.0.sc</a> (以 <a href="https://github.com/tangency-labs/solidcraft/releases/tag/v0.71.0">Solidcraft 0.71.0</a> 繪製)</p>
 <h3 id="h000007">F82565Q00AP</h3>
-<p><a href="/downloads/F82565Q00AP_3.json">F82565Q00AP_3.json</a></p>
-<p><a href="/downloads/F82565Q00AP_3.scprt">F82565Q00AP_3.scprt</a> (必須根據實際零件進行修改)</p>
-<hr>
-<p><a href="/downloads/F82565Q00AP.scprt">F82565Q00AP.scprt</a></p>
-<p><a href="/downloads/F82565Q00AP_nxopen.py">F82565Q00AP_nxopen.py</a></p>
-<p>以下由 <a href="/downloads/F82565Q00AP.scad">F82565Q00AP.scad</a> 模型推算。哪些面實際與機殼或門鎖接觸，需對照實品或機殼確認。</p>
-<p><strong>基準面（建議）</strong></p>
-<table border="1">
-<thead>
-<tr>
-<th>基準</th>
-<th>定義</th>
-<th>控制項目</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>A（主基準）</td>
-<td>兩支樞軸銷的共同軸線：X=53.78、Z=31.97，平行 Y</td>
-<td>旋轉中心、兩銷同軸</td>
-</tr>
-<tr>
-<td>B（軸向）</td>
-<td>右耳外側面（右銷根部），Y=97</td>
-<td>軸向定位與間隙</td>
-</tr>
-<tr>
-<td>C（角向）</td>
-<td>軸線 A 到前端尖點 (X=0.03, Z=24.78) 的連線</td>
-<td>兩臂的相對角度</td>
-</tr>
-</tbody>
-</table>
-<p>先前建議用 Y=0 端面當基準 B，那適合量總寬；看組裝配合時，改用 Y=97 的軸肩較合理。</p>
-<p><strong>樞軸配合（最優先）</strong></p>
-<table border="1">
-<thead>
-<tr>
-<th>項目</th>
-<th>模型值 (mm)</th>
-<th>組裝關注點</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>銷直徑</td>
-<td>Ø4.98</td>
-<td>與機殼孔的間隙，過緊會回彈不順</td>
-</tr>
-<tr>
-<td>左銷長</td>
-<td>5.97</td>
-<td>插入深度、是否脫出</td>
-</tr>
-<tr>
-<td>右銷長</td>
-<td>5.27</td>
-<td>同上</td>
-</tr>
-<tr>
-<td>兩軸肩距（Y=33.5 到 97）</td>
-<td>63.5</td>
-<td>軸向卡死或晃動</td>
-</tr>
-<tr>
-<td>左銷端到右銷端</td>
-<td>約 68.77</td>
-<td>裝入時需要的彈性變形空間</td>
-</tr>
-</tbody>
-</table>
-<p>兩支銷<strong>都朝 +Y 伸出</strong>，左銷是從左耳朝內側長出。請確認機殼孔位方向一致。</p>
-<p><strong>作動尺寸（XZ 平面）</strong></p>
-<table border="1">
-<thead>
-<tr>
-<th>項目</th>
-<th>模型值</th>
-<th>組裝關注點</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>軸線到前端尖點</td>
-<td>R54.23</td>
-<td>前端行程</td>
-</tr>
-<tr>
-<td>軸線到葉片端點 (84.86, 0.06)</td>
-<td>R44.54</td>
-<td>葉片端行程</td>
-</tr>
-<tr>
-<td>上述兩方向夾角</td>
-<td>約 126.6°</td>
-<td>按鍵與門鎖的作動時機</td>
-</tr>
-<tr>
-<td>每轉 1° 的位移（前端／葉片端）</td>
-<td>約 0.95／0.78 mm</td>
-<td>評估角度誤差的影響</td>
-</tr>
-</tbody>
-</table>
-<p><strong>空間與干涉</strong></p>
-<ul>
-<li>外形約 86.5（X）× 102.3（Y）× 38.1（Z）mm。</li>
-<li>左、右耳厚度為 2 與 3.5 mm。左耳較薄，裝入時要留意斷裂。</li>
-<li>前端段位於 Y=0–18，寬葉片段位於 Y=45.75–85，請分別檢查與對接件的重疊量。</li>
-</ul>
+<p><img src="/images/F82565Q00AP_in_solidcraft_0.71.0.png" alt="" width="300" height="268"><br></p>
+<p><a href="/downloads/F82565Q00AP_in_solidcraft_0.71.0.sc">F82565Q00AP_in_solidcraft_0.71.0.sc</a></p>
 <h1 id="h000009">模式</h1>
 <p>當時間可以自主安排的人士而言，人生其實進入了一個非常珍貴的階段。</p>
 <p>這個階段最重要的，不再是賺更多錢、追求更高職位，或不斷證明自己的能力，而是：</p>
