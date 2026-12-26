@@ -1022,6 +1022,8 @@ window.MathJax = {
 
 
 <h2 id="h000006">微波爐</h2>
+<p><video width="600" height="150" controls="controls">
+<source src="/downloads/F82565Q00AP_door_sim_v2.mp4" type="video/mp4" /></video></p>
 <p><a href="/downloads/NN-ST557使用說明書.pdf">NN-ST557使用說明書.pdf</a></p>
 <p><a href="/downloads/PANASONIC-NN-K5840SF-NN-K5841JF-NN-K5740MF-NN-K5741JF-NN-K5640MF-NN-K5540MF-NN-K5541JF-NN-K5542MF-NN-K5543MF-NN-K5544MF-MICROWAVE-OVEN-REPAIR-MANUAL.PDF">PANASONIC-NN-K5840SF-NN-K5841JF-NN-K5740MF-NN-K5741JF-NN-K5640MF-NN-K5540MF-NN-K5541JF-NN-K5542MF-NN-K5543MF-NN-K5544MF-MICROWAVE-OVEN-REPAIR-MANUAL.PDF</a></p>
 <p>2010 年製作的 Panasonic NN ST557 微波爐 (<a href="/downloads/panasonic_nn_st557_microwave.pdf">panasonic_nn_st557_microwave.pdf</a>)，於 2011 年 1 月 20 日在全國電子購買，期間曾經請原廠更換過薄膜面板。終於在購入將近 16 年之後，Door Opening Lever (爐門撐桿或稱為爐門頂桿，組裝圖中 E8，零件編號: F82565Q00AP) 連桿支撐處斷裂。</p>
@@ -1077,6 +1079,9 @@ window.MathJax = {
 </tbody>
 </table>
 <p>兩支銷都朝同一個方向（+X）。</p>
+<p>version 2:</p>
+<p><a href="/downloads/F82565Q00AP_in_solidcraft_0.71.0_v2.sc">F82565Q00AP_in_solidcraft_0.71.0_v2.sc</a></p>
+<p><a href="/downloads/F82565Q00AP_v2.stl">F82565Q00AP_v2.stl</a></p>
 <h1 id="h000009">模式</h1>
 <p>當時間可以自主安排的人士而言，人生其實進入了一個非常珍貴的階段。</p>
 <p>這個階段最重要的，不再是賺更多錢、追求更高職位，或不斷證明自己的能力，而是：</p>
