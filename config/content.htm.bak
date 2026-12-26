@@ -1044,7 +1044,7 @@ window.MathJax = {
 <p><a href="/downloads/F82565Q00AP.stl">F82565Q00AP.stl</a></p>
 <p><a href="https://www.printables.com/model/1976724-panasonic-microwave-door-opening-lever-f82565q00ap">https://www.printables.com/model/1976724-panasonic-microwave-door-opening-lever-f82565q00ap</a> </p>
 <p>料號資料顯示 F82565Q00AP 可用於 NN-ST557：紐西蘭零件商的相容清單列有 NN-ST557M 和 NN-ST557W。</p>
-<p><img src="/images/measurement.png" alt="" width="300" height="250"></p>
+<p><img src="/images/measurement.png" width="600" height="500" caption="false"></p>
 <p><strong>STL 量測結果</strong>（假設單位為 mm，外觀見 F82565Q00AP_views.png）</p>
 <table border="1">
 <thead>
