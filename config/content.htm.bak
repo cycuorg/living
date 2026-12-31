@@ -1024,6 +1024,7 @@ window.MathJax = {
 <h2 id="h000006">微波爐</h2>
 <p><iframe width="560" height="315" src="https://www.youtube.com/embed/wbcHrQVmAOo?si=rXEOiYBEcGBGqlzZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></p>
 <p><iframe width="560" height="315" src="https://www.youtube.com/embed/V-Wg8kIlXJk?si=uiCK1HKOjMnTcNjn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/Th7v-LcoU-k?si=0nLt4Cb1a35igRsM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></p>
 <p><video width="560" height="315" controls="controls">
 <source src="/downloads/F82565Q00AP_door_sim_v2.mp4" type="video/mp4" /></video></p>
 <p><a href="/downloads/NN-ST557使用說明書.pdf">NN-ST557使用說明書.pdf</a></p>
@@ -1044,7 +1045,7 @@ window.MathJax = {
 <p><a href="/downloads/F82565Q00AP_in_solidcraft_0.71.0.sc">F82565Q00AP_in_solidcraft_0.71.0.sc</a> (以 <a href="https://github.com/tangency-labs/solidcraft/releases/tag/v0.71.0">Solidcraft 0.71.0</a> 繪製)</p>
 <h3 id="h000007">F82565Q00AP</h3>
 <p><img src="/images/F82565Q00AP.png" alt="" width="300"><br></p>
-<p><a href="/downloads/F82565Q00AP_in_solidcraft_0.71.0.sc">F82565Q00AP_in_solidcraft_0.71.0.sc</a></p>
+<p><a href="/downloads/F82565Q00AP_in_solidcraft_0.71.0_v6.sc">F82565Q00AP_in_solidcraft_0.71.0_v6.sc</a></p>
 <p><a href="/downloads/F82565Q00AP.stl">F82565Q00AP.stl</a></p>
 <p><a href="https://www.printables.com/model/1976724-panasonic-microwave-door-opening-lever-f82565q00ap">https://www.printables.com/model/1976724-panasonic-microwave-door-opening-lever-f82565q00ap</a> </p>
 <p>料號資料顯示 F82565Q00AP 可用於 NN-ST557：紐西蘭零件商的相容清單列有 NN-ST557M 和 NN-ST557W。</p>
