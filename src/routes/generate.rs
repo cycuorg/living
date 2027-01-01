@@ -88,6 +88,10 @@ img.add_border {{ border: 3px solid blue; }}
     overflow-wrap: anywhere;
 }}
 
+h1[id] {{
+    scroll-margin-top: 5em;
+}}
+
 .page-navigation a:hover {{
     text-decoration: underline;
 }}
@@ -356,13 +360,14 @@ fn render_page(index: usize, pages: &[Page], site_title: &str) -> String {
         &navigation_links(pages),
     );
 
+    // Previous / Next 放在標題上方
+    output.push_str(&render_previous_next(index, pages));
     output.push_str(&format!(
         "<h1 id=\"{id}\">{title} <button type=\"button\" class=\"copy-short-url\" style=\"font-size:.55em;vertical-align:middle;margin-left:8px;padding:4px 8px;cursor:pointer\" onclick=\"copyShortUrl('{id}', this)\">複製短網址</button></h1>\n",
         id = escape_html(&page.id),
         title = escape_html(&page.title),
     ));
 
-    output.push_str(&render_previous_next(index, pages));
     // 靜態頁同樣還原 pre 內 <br>/CR，否則 SyntaxHighlighter 會整段變一行
     let body = normalize_preformatted_html(&page.body);
     output.push_str(&fix_static_paths(&body));
@@ -482,7 +487,8 @@ fn do_generate(state: &AppState, site_title: &str) -> Result<String, Box<dyn Err
             title: escape_text(&page.title),
             text: escape_text(&strip_tags(&page.body)?),
             tags: String::new(),
-            url: encode_url(&page.filename),
+            // 搜尋結果連到永久短網址 content/s/{id}/（相對於 content/）
+            url: format!("s/{}/", page.id),
         });
 
         log.push_str(&format!("產生：{}\n", page.filename));

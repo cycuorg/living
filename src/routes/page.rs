@@ -161,9 +161,9 @@ async fn get_page_inner(
         };
         let edit_nav = render_edit_prev_next(idx, &pages);
         let editor_html = format!(
-            r#"{banner}<h2>編輯：{ptitle}</h2>
+            r#"{banner}{edit_nav}
+<h2>編輯：{ptitle}</h2>
 <p style="color:#666;font-size:0.85em">寫入路徑：{path}</p>
-{edit_nav}
 <form id="cms-edit-form" action="/save_single_page" method="post" accept-charset="UTF-8">
 <input type="hidden" name="page_order" value="{idx}">
 <input type="hidden" name="action" value="save">
@@ -261,6 +261,22 @@ pub async fn sitemap(State(state): State<AppState>, headers: HeaderMap) -> impl 
     }
 }
 
+/// 搜尋結果連結：優先使用短網址 /content/s/{id}/。
+/// 尚未 Convert（沒有 ID 或短網址檔案）時，退回 /get_page/標題，避免 404。
+fn search_result_href(base_dir: &std::path::Path, title: &str, id: &str) -> String {
+    if !id.is_empty() {
+        let short_index = base_dir
+            .join("content")
+            .join("s")
+            .join(id)
+            .join("index.html");
+        if short_index.is_file() {
+            return format!("/content/s/{}/", encode_url(id));
+        }
+    }
+    format!("/get_page/{}", encode_url(title))
+}
+
 #[derive(Deserialize)]
 pub struct SearchQuery {
     q: Option<String>,
@@ -286,10 +302,10 @@ pub async fn search(
             );
             if !keyword.is_empty() {
                 body.push_str(&format!("<h3>結果：{} 筆</h3><ul>", results.len()));
-                for (t, snip) in &results {
+                for (t, id, snip) in &results {
                     body.push_str(&format!(
-                        r#"<li><a href="/get_page/{}"><strong>{}</strong></a><br><small>{}</small></li>"#,
-                        encode_url(t),
+                        r#"<li><a href="{}"><strong>{}</strong></a><br><small>{}</small></li>"#,
+                        search_result_href(&state.base_dir, t, id),
                         escape_html(t),
                         escape_html(snip)
                     ));

@@ -1039,12 +1039,16 @@ window.MathJax = {
 <p>這只頂桿與爐門卡榫各負責按壓一個微動開關，以便判定爐門是開或關，只有在確定爐門是關閉的情況下，微波爐才會啟動。</p>
 <p><img src="/images/panasonic_nn_st557_door_open_lever.png" alt="" width="300" height="167"></p>
 <p><img src="/images/panasonic_nn_st557_door_opening_lever.png" alt="" width="300" height="182"> (斷裂部分在圖左側的軸接凸起臂，主因是按壓處距離撐桿受力支點較遠處，長時間點按撞擊，導致左臂與旋轉軸接凸起小圓柱之間斷裂)</p>
+<p><img src="/images/F82565Q00AP_2.jpg" alt="" width="300" height="294"></p>
+<p><img src="/images/F82565Q00AP_1.jpg" alt="" width="300" height="297"></p>
 <p><img src="/images/panasonic_nn_st557_door_opening_lever2.png" alt="" width="300" height="219"></p>
 <p>在考慮購買零件更換前，先用快乾膠接合後，目前只要開門點按時，儘量靠近受力支點 (左側)，希望可以再撐一陣子。</p>
 <p>另外一個辦法，可以自行設法列印一個。</p>
 <p><a href="/downloads/F82565Q00AP_in_solidcraft_0.71.0.sc">F82565Q00AP_in_solidcraft_0.71.0.sc</a> (以 <a href="https://github.com/tangency-labs/solidcraft/releases/tag/v0.71.0">Solidcraft 0.71.0</a> 繪製)</p>
 <h3 id="h000007">F82565Q00AP</h3>
 <p><img src="/images/F82565Q00AP_in_solidcraft_0.71.png" alt="" width="300" height="296"><br></p>
+<p><img src="/images/F82565Q00AP_1.jpg" alt="" width="300" height="297"></p>
+<p><img src="/images/F82565Q00AP_2.jpg" alt="" width="300" height="294"></p>
 <p><a href="/downloads/F82565Q00AP_in_solidcraft_0.71.0_v6.sc">F82565Q00AP_in_solidcraft_0.71.0_v6.sc</a></p>
 <p><a href="/downloads/F82565Q00AP.stl">F82565Q00AP.stl</a></p>
 <p><a href="https://www.printables.com/model/1976724-panasonic-microwave-door-opening-lever-f82565q00ap">https://www.printables.com/model/1976724-panasonic-microwave-door-opening-lever-f82565q00ap</a> </p>
@@ -1082,9 +1086,6 @@ window.MathJax = {
 </tbody>
 </table>
 <p>兩支銷都朝同一個方向（+X）。</p>
-<p>version 2:</p>
-<p><a href="/downloads/F82565Q00AP_in_solidcraft_0.71.0_v2.sc">F82565Q00AP_in_solidcraft_0.71.0_v2.sc</a></p>
-<p><a href="/downloads/F82565Q00AP_v2.stl">F82565Q00AP_v2.stl</a></p>
 <h1 id="h000009">模式</h1>
 <p>當時間可以自主安排的人士而言，人生其實進入了一個非常珍貴的階段。</p>
 <p>這個階段最重要的，不再是賺更多錢、追求更高職位，或不斷證明自己的能力，而是：</p>

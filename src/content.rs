@@ -431,7 +431,8 @@ pub fn render_side_menu(pages: &[Page]) -> String {
     html
 }
 
-pub fn search_content(pages: &[Page], keyword: &str) -> Vec<(String, String)> {
+/// 回傳 (標題, 永久 ID, 摘要)
+pub fn search_content(pages: &[Page], keyword: &str) -> Vec<(String, String, String)> {
     let kw = keyword.trim().to_lowercase();
     if kw.is_empty() {
         return vec![];
@@ -447,7 +448,7 @@ pub fn search_content(pages: &[Page], keyword: &str) -> Vec<(String, String)> {
             } else {
                 snippet
             };
-            results.push((page.title.clone(), snippet));
+            results.push((page.title.clone(), page.id.clone(), snippet));
         }
     }
     results

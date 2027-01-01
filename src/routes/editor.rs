@@ -104,10 +104,10 @@ pub async fn edit_all(
         ""
     };
     let editor_html = format!(
-        r#"{banner}<h2>Edit All（content.htm）</h2>
+        r#"{banner}{edit_nav}
+<h2>Edit All（content.htm）</h2>
 <p style="color:#c00">儲存將覆蓋整個 content.htm</p>
 <p style="color:#666;font-size:0.9em">路徑：{path}</p>
-{edit_nav}
 <form id="cms-edit-form" action="/save_page" method="post" accept-charset="UTF-8">
 <input type="hidden" name="base_hash" value="{base_hash}">
 <textarea class="cms-editor" name="content">{content}</textarea>
